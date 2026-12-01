@@ -7,7 +7,7 @@ module.exports = {
 		name: "adminonly",
 		aliases: ["adonly", "onlyad", "onlyadmin"],
 		version: "1.5",
-		author: "Aminul Sardar",
+		author: "Mahin Raj",
 		countDown: 5,
 		role: 2,
 		description: {
